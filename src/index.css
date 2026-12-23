@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-oil: #172d32;
+  --color-oil-deep: #112226;
+  --color-oil-soft: #244249;
+  --color-teal: #4e9290;
+  --color-ivory: #f2f0e8;
+  --color-copper: #bb8a64;
+  --color-copper-light: #cda07b;
+  --color-sand: #ece7da;
+  --color-muted: #536a6d;
+
+  --font-sans: "Open Sans", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-ivory);
+    color: var(--color-oil);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+  }
+
+  ::selection {
+    background-color: var(--color-copper);
+    color: var(--color-oil);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-copper);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-weight: 700;
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .section-anchor {
+    scroll-margin-top: 5rem;
+  }
+
+  .hairline {
+    border-color: rgba(23, 45, 50, 0.14);
+  }
+
+  .hairline-light {
+    border-color: rgba(242, 240, 232, 0.16);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

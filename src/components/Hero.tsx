@@ -1,4 +1,4 @@
-import heroWide from "../assets/hero-wide.jpg";
+import heroWide from "../assets/hero-wide.webp";
 import {
   company,
   defaultWhatsAppMessage,

@@ -1,6 +1,6 @@
-import desinstalacao from "../assets/servico-desinstalacao.jpg";
-import instalacao from "../assets/servico-instalacao.jpg";
-import manutencao from "../assets/servico-manutencao.jpg";
+import desinstalacao from "../assets/servico-desinstalacao.webp";
+import instalacao from "../assets/servico-instalacao.webp";
+import manutencao from "../assets/servico-manutencao.webp";
 import { services, type ServiceId } from "../config/site";
 
 interface ServicesProps {

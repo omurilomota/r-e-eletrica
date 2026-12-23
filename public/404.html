@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página não encontrada | R&amp;E Elétrica</title>
+    <meta name="robots" content="noindex" />
+    <style>
+      :root {
+        --oil: #172d32;
+        --oil-deep: #112226;
+        --ivory: #f2f0e8;
+        --copper: #bb8a64;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: var(--oil);
+        color: var(--ivory);
+        font-family: "Open Sans", Arial, sans-serif;
+        text-align: center;
+        padding: 2rem;
+      }
+      .mark { width: 72px; height: 72px; margin: 0 auto 1.5rem; }
+      h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 0.75rem; }
+      p { color: rgba(242, 240, 232, 0.8); font-size: 1.125rem; margin: 0 0 2rem; }
+      a {
+        display: inline-block;
+        background: var(--ivory);
+        color: var(--oil-deep);
+        text-decoration: none;
+        font-weight: 600;
+        padding: 0.9rem 1.75rem;
+        border-radius: 0.25rem;
+      }
+      a:hover { background: #ece7da; }
+      .code {
+        font-size: 0.875rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--copper);
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="20" fill="none" stroke="#f2f0e8" stroke-width="4"
+          stroke-dasharray="96 30" stroke-linecap="round" transform="rotate(-40 32 32)" />
+        <path d="M35.5 13 23 34h8.5L28 51l13-21h-8.5z" fill="#bb8a64" />
+      </svg>
+      <p class="code">Erro 404</p>
+      <h1>Página não encontrada</h1>
+      <p>O endereço que você tentou abrir não existe (ou mudou de lugar).</p>
+      <a href="/">Voltar ao site</a>
+    </main>
+  </body>
+</html>
